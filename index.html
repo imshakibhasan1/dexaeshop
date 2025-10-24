@@ -1,46 +1,1044 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazing Product Landing Page</title>
+    <title>F11-2 Wireless Collar Microphone - Okkbd.com</title>
     <style>
-        body { font-family: sans-serif; margin: 0; padding: 20px; text-align: center; }
-        header { background: #f4f4f4; padding: 40px; }
-        h1 { color: #333; }
-        .product-image { max-width: 100%; height: auto; margin: 20px 0; border-radius: 8px; }
-        .price { font-size: 2em; color: green; margin: 20px 0; }
-        /* This is where your payment button will go */
-        .buy-button-container { margin: 30px 0; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #424242;
+            background-color: #F5F5F5;
+            line-height: 1.6;
+        }
+
+        .header {
+            background-color: #424242;
+            color: white;
+            padding: 10px 0;
+            font-size: 14px;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 30px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1A237E;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: #424242;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #1A237E;
+        }
+
+        .cart-icon {
+            position: relative;
+            color: #1A237E;
+            font-size: 20px;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: #FFB300;
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+        }
+
+        .breadcrumb {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            font-size: 14px;
+            color: #757575;
+        }
+
+        .breadcrumb a {
+            color: #757575;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            color: #1A237E;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1A237E 0%, #3F51B5 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: #FFB300;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .product-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .product-images {
+            position: sticky;
+            top: 100px;
+        }
+
+        .main-image {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            margin-bottom: 20px;
+        }
+
+        .thumbnail-container {
+            display: flex;
+            gap: 15px;
+        }
+
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .thumbnail:hover,
+        .thumbnail.active {
+            border-color: #1A237E;
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .product-title {
+            font-size: 32px;
+            color: #1A237E;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .category {
+            color: #3F51B5;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .price-section {
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #F5F5F5;
+            border-radius: 8px;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: #757575;
+            font-size: 20px;
+            margin-right: 15px;
+        }
+
+        .current-price {
+            color: #1A237E;
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        .savings {
+            display: inline-block;
+            background-color: #FFB300;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+
+        .features {
+            margin: 30px 0;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 15px;
+            padding: 12px;
+            background-color: #F5F5F5;
+            border-radius: 6px;
+        }
+
+        .feature-icon {
+            color: #3F51B5;
+            margin-right: 12px;
+            font-size: 20px;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .quantity-btn {
+            width: 40px;
+            height: 40px;
+            border: 2px solid #1A237E;
+            background-color: white;
+            color: #1A237E;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 20px;
+            transition: all 0.3s;
+        }
+
+        .quantity-btn:hover {
+            background-color: #1A237E;
+            color: white;
+        }
+
+        .quantity-input {
+            width: 60px;
+            height: 40px;
+            text-align: center;
+            border: 2px solid #E0E0E0;
+            border-radius: 6px;
+            font-size: 18px;
+        }
+
+        .action-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 16px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: #1A237E;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #0D47A1;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(26, 35, 126, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: #3F51B5;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background-color: #303F9F;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(63, 81, 181, 0.4);
+        }
+
+        .btn-call {
+            background-color: #00C853;
+            color: white;
+        }
+
+        .btn-call:hover {
+            background-color: #00A444;
+        }
+
+        .specs-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #E0E0E0;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: #757575;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .tab.active {
+            color: #1A237E;
+            border-bottom-color: #1A237E;
+        }
+
+        .tab-content {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .spec-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .spec-item {
+            padding: 20px;
+            background-color: #F5F5F5;
+            border-radius: 8px;
+            border-left: 4px solid #3F51B5;
+        }
+
+        .spec-label {
+            font-weight: 600;
+            color: #1A237E;
+            margin-bottom: 8px;
+        }
+
+        .usage-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .usage-list li {
+            padding: 12px;
+            margin-bottom: 10px;
+            background-color: #F5F5F5;
+            border-radius: 6px;
+            padding-left: 40px;
+            position: relative;
+        }
+
+        .usage-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 15px;
+            color: #3F51B5;
+            font-weight: bold;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #1A237E 0%, #3F51B5 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .cta-btn {
+            background-color: #FFB300;
+            color: white;
+            padding: 18px 48px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #FFA000;
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(255, 179, 0, 0.4);
+        }
+
+        .footer {
+            background-color: #424242;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer a {
+            color: #FFB300;
+            text-decoration: none;
+        }
+
+        .order-section {
+            background-color: white;
+            padding: 60px 20px;
+        }
+
+        .order-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .order-header {
+            background-color: #E8F5E9;
+            border-left: 4px solid #00C853;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 6px;
+        }
+
+        .success-message {
+            color: #424242;
+            margin: 0;
+        }
+
+        .billing-section,
+        .shipping-section,
+        .order-summary {
+            background-color: #F5F5F5;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+
+        .billing-section h3,
+        .shipping-section h3,
+        .order-summary h3 {
+            color: #1A237E;
+            font-size: 24px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #424242;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #E0E0E0;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #3F51B5;
+        }
+
+        .add-notes-btn {
+            background: none;
+            border: none;
+            color: #3F51B5;
+            cursor: pointer;
+            font-size: 15px;
+            padding: 0;
+            margin-bottom: 10px;
+        }
+
+        .order-notes {
+            margin-top: 10px;
+            min-height: 80px;
+        }
+
+        .shipping-options {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+            background-color: white;
+            border: 2px solid #E0E0E0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .radio-option:hover {
+            border-color: #3F51B5;
+        }
+
+        .radio-option input[type="radio"] {
+            margin-right: 12px;
+            width: 20px;
+            height: 20px;
+        }
+
+        .radio-option .price {
+            font-weight: bold;
+            color: #1A237E;
+        }
+
+        .order-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .order-table th {
+            text-align: left;
+            padding: 15px;
+            background-color: white;
+            color: #424242;
+            font-weight: 600;
+            border-bottom: 2px solid #E0E0E0;
+        }
+
+        .order-table td {
+            padding: 15px;
+            border-bottom: 1px solid #E0E0E0;
+        }
+
+        .product-row {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .product-thumb {
+            width: 60px;
+            height: 60px;
+            border-radius: 6px;
+        }
+
+        .quantity-badge {
+            color: #757575;
+            font-size: 14px;
+        }
+
+        .total-row td {
+            font-size: 18px;
+            color: #1A237E;
+            border-bottom: none;
+        }
+
+        .coupon-section {
+            margin: 20px 0;
+        }
+
+        .coupon-input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #E0E0E0;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .payment-methods {
+            margin: 25px 0;
+        }
+
+        .bkash-logo {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .place-order-btn {
+            width: 100%;
+            padding: 18px;
+            background-color: #1A237E;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .place-order-btn:hover {
+            background-color: #0D47A1;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(26, 35, 126, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .product-section {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .product-images {
+                position: static;
+            }
+
+            .spec-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .product-title {
+                font-size: 24px;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Introducing the Amazing [Your Product Name]!</h1>
-        <p>The solution to your biggest problem, delivered instantly.</p>
-    </header>
-
-    <img src="https://via.placeholder.com/600x400?text=Product+Image+Here" alt="Product Image" class="product-image">
-
-    <section class="details">
-        <h2>Why You Need This</h2>
-        <ul>
-            <li>Benefit 1: Saves you time.</li>
-            <li>Benefit 2: Is super easy to use.</li>
-            <li>Benefit 3: High quality and reliable.</li>
-        </ul>
-    </section>
-
-    <div class="price">Only $49.99</div>
-
-    <div class="buy-button-container">
-        <button style="padding: 15px 30px; font-size: 1.2em; background-color: #007bff; color: white; border: none; cursor: pointer; border-radius: 5px;">
-            Secure Checkout (Add Payment Link Here)
-        </button>
+    <div class="header">
+        <div class="header-content">
+            <div class="contact-info">
+                <span>📞 01974757999</span>
+                <span>🕐 Sat - Fri: 8:00 - 23:00</span>
+            </div>
+            <div class="social-icons">
+                <span>📘</span>
+                <span>📷</span>
+                <span>💬</span>
+            </div>
+        </div>
     </div>
 
-    <footer>
-        <p>&copy; 2025 [Your Company Name]</p>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">Okkbd.com</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#microphone">Microphone</a></li>
+                <li><a href="#tripod">Tripod & Photography</a></li>
+                <li><a href="#gadget">Gadget</a></li>
+                <li><a href="#offers">Offer Zone</a></li>
+            </ul>
+            <div class="cart-icon">
+                🛒
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <section class="hero">
+        <div class="hero-badge">🎙️ Professional Audio Solution</div>
+        <h1>F11-2 Wireless Collar Microphone</h1>
+        <p>99% শব্দ বাতিলকরণ প্রযুক্তি - প্রিমিয়াম রেকর্ডিং এবং স্ট্রিমিং সহজ!</p>
+    </section>
+
+    <section class="product-section">
+        <div class="product-images">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Crect fill='%23f5f5f5' width='600' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' fill='%231A237E'%3EF11-2 Microphone%3C/text%3E%3C/svg%3E" alt="F11-2 Wireless Microphone" class="main-image" id="mainImage">
+            <div class="thumbnail-container">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect fill='%23e0e0e0' width='80' height='80'/%3E%3C/svg%3E" class="thumbnail active" alt="Thumbnail 1">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect fill='%23e0e0e0' width='80' height='80'/%3E%3C/svg%3E" class="thumbnail" alt="Thumbnail 2">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h2 class="product-title">F11-2 Wireless Collar Microphone with 99% Noise Cancellation</h2>
+            <p class="category">Category: <a href="#" style="color: #3F51B5;">Wireless microphone</a></p>
+
+            <div class="price-section">
+                <span class="original-price">৳ 2,200</span>
+                <span class="current-price">৳ 1,200</span>
+                <span class="savings">Save ৳1,000</span>
+            </div>
+
+            <div class="features">
+                <div class="feature-item">
+                    <span class="feature-icon">✓</span>
+                    <div>শক্তি হারিয়ে শেষ মুহূর্তে কলার সুবিধা।</div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">✓</span>
+                    <div>শুধু টাচিং কলার তারপর টেলিফোনিং যেমন এর কাজ দেওয়ার পরিবর্তন অম্যানটে সরাসরি ক্রাই ইন্টেজার গ্রহণ করলে দীর্ঘ আয়োনামের মিথ আদি তিন ধরনের আবশ্যক গ্রীব।</div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">✓</span>
+                    <div>২ পিসের অথবা সেন্স করতের পারে টাইপ পোল্টা মিস করে দেওয়া হবে।</div>
+                </div>
+            </div>
+
+            <div class="quantity-selector">
+                <button class="quantity-btn" onclick="decreaseQuantity()">−</button>
+                <input type="number" class="quantity-input" id="quantity" value="1" min="1">
+                <button class="quantity-btn" onclick="increaseQuantity()">+</button>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-secondary" onclick="scrollToOrder()">ORDER NOW</button>
+                <button class="btn btn-call" onclick="callNow()">📞 কল করুন: 01974757999</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="specs-section">
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('description')">Description</button>
+            <button class="tab" onclick="showTab('reviews')">Reviews</button>
+        </div>
+
+        <div class="tab-content" id="tabContent">
+            <h3 style="color: #1A237E; font-size: 28px; margin-bottom: 25px;">🎤 F11-2 ওয়্যারলেস কলার মাইক্রোফোন – প্রিমিয়াম রেকর্ডিং এবং স্ট্রিমিং সহজ!</h3>
+            
+            <p style="margin-bottom: 20px;">আপনি যদি ইউটিউবার, পডকাস্টর, তত্ত্বা, শেয়ার বা নিগমায় জলদায় হলেন F-1-2 Wireless Collar Microphone হতে পারে আপনারে নির্ভরযোগ্য অডিও পার্টনার।</p>
+
+            <div class="spec-grid">
+                <div class="spec-item">
+                    <div class="spec-label">🎯 99% Noise Cancellation</div>
+                    <div>শোতারম সাদারেস তিন সবথেকে জীরুষ্ট অনর্থক বেড়কর্তি, যেশমোন মেয়ে, মশহর সঙ্গানবার্তি, মোট এম জেবাতৃষ্টি তুমন হচ্ছে সেরম</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-label">🎙️ ব্যাটারি ব্যাকআপ ৫-৬ ঘণ্টা</div>
+                    <div>লম্ব সময়ে ব্যবহার করো একো সাইকাল সাহেলে মডে</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-label">📱 3-in-1 সামঞ্জস্য</div>
+                    <div>iPhone, Android (Type-C), 3.5mm- শেখাইকা কাজ করে</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-label">🎯 Omni-directional + Cardioid Pickup</div>
+                    <div>সব দিক থেকে শুধু প্রয়োজন কন্ডমেটর</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-label">🛡️ সেষিল ও ABS বডি</div>
+                    <div>টেকসই এবং শোলদার্সএকদ</div>
+                </div>
+            </div>
+
+            <h4 style="color: #1A237E; margin-top: 40px; margin-bottom: 20px; font-size: 22px;">ব্যবহারের ক্ষেত্রসমূহ কি কি পাদছেন?</h4>
+            <ul class="usage-list">
+                <li>২ পিস মাইক্রোফোন</li>
+                <li>১টি সিং রিসিভার</li>
+                <li>৩টি সিস টাইকিং সি টাইকিং কেবল</li>
+                <li>১টি সিং স্টুয়্যারাম খেল</li>
+                <li>৫টি সাদরে শোল্ডার পিচাড়া মেডুউলাস।</li>
+            </ul>
+
+            <h4 style="color: #1A237E; margin-top: 40px; margin-bottom: 20px; font-size: 22px;">🔥 ব্যবহার উপযোগিতা:</h4>
+            <p>লাইভ স্ট্রিমিং, অনলাইনের ক্লাস, বক্তৃতা, সাক্ষাৎকার, লেনেছ রেকর্ডেড, খেডিম, উপস্থাপনা, চচি, স্টেজ পারফারমেন্স এবং আছাড় আরোকে দিগুত!</p>
+
+            <p style="margin-top: 30px;"><strong>🌐 অর্ডার করুন:</strong> <a href="https://okkbd.com/" style="color: #3F51B5;">https://okkbd.com/</a></p>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Upgrade Your Audio Quality?</h2>
+        <p>Get the F11-2 Wireless Microphone today and experience professional-grade sound!</p>
+        <button class="cta-btn" onclick="scrollToOrder()">অর্ডার করুন এখনই</button>
+    </section>
+
+    <section class="order-section" id="orderSection">
+        <div class="order-container">
+            <div class="order-header">
+                <p class="success-message">✓ "F11-2 Wireless Collar Microphone with 99% Noise Cancellation for iPhone, Android & Type-C Devices" has been added to your cart.</p>
+            </div>
+
+            <div class="billing-section">
+                <h3>Billing details</h3>
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="name">আপনার নাম *</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">মোবাইল নাম্বার *</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">আপনার সম্পূর্ণ ঠিকানা *</label>
+                        <input type="text" id="address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Country / Region *</label>
+                        <p style="color: #1A237E; font-weight: 600;">Bangladesh</p>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="button" class="add-notes-btn">▸ Add Order Notes</button>
+                        <textarea id="orderNotes" class="order-notes" placeholder="Notes about your order, e.g. special notes for delivery." style="display: none;"></textarea>
+                    </div>
+                </form>
+            </div>
+
+            <div class="shipping-section">
+                <h3>Shipping</h3>
+                <div class="shipping-options">
+                    <label class="radio-option">
+                        <input type="radio" name="shipping" value="dhaka" checked>
+                        <span>ঢাকা সিটি এরিয়ার বাহিরে:</span>
+                        <span class="price">100৳</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="shipping" value="outside">
+                        <span>ঢাকা সিটির ভিতরে:</span>
+                        <span class="price">60৳</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="order-summary">
+                <h3>Your order</h3>
+                <table class="order-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="product-row">
+                                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Crect fill='%23e0e0e0' width='60' height='60'/%3E%3C/svg%3E" alt="Product" class="product-thumb">
+                                    <div>
+                                        <p>F11-2 Wireless Collar Microphone with 99% Noise Cancellation for iPhone, Android & Type-C Devices</p>
+                                        <span class="quantity-badge">× 1</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>1,200৳</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Subtotal</strong></td>
+                            <td><strong>1,200৳</strong></td>
+                        </tr>
+                        <tr class="total-row">
+                            <td><strong>Total</strong></td>
+                            <td><strong id="totalAmount">1,300৳</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+               
+                <div class="payment-methods">
+                    <label class="radio-option">
+                        <input type="radio" name="payment" value="cod" checked>
+                        <span>Cash on delivery</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="payment" value="bkash">
+                        <span>বিকাশ পেমেন্ট আভার ৫% ছাড়</span>
+                    </label>
+                    <div class="bkash-logo">
+                        <svg viewBox="0 0 120 40" width="120" height="40">
+                            <text x="10" y="25" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#E2136E">bKash</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <button type="submit" class="place-order-btn" onclick="submitOrder()">
+                    🔒 PLACE ORDER 1,300৳
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Okkbd.com - All Rights Reserved</p>
+            <p>Contact: 01974757999 | Email: info@okkbd.com</p>
+            <p><a href="https://okkbd.com/">Visit our website</a></p>
+        </div>
     </footer>
+
+    <script>
+        let quantity = 1;
+
+        function increaseQuantity() {
+            quantity++;
+            document.getElementById('quantity').value = quantity;
+        }
+
+        function decreaseQuantity() {
+            if (quantity > 1) {
+                quantity--;
+                document.getElementById('quantity').value = quantity;
+            }
+        }
+
+        document.getElementById('quantity').addEventListener('change', function() {
+            let value = parseInt(this.value);
+            if (value < 1 || isNaN(value)) {
+                this.value = 1;
+                quantity = 1;
+            } else {
+                quantity = value;
+            }
+        });
+
+        function addToCart() {
+            const currentCount = parseInt(document.querySelector('.cart-count').textContent);
+            document.querySelector('.cart-count').textContent = currentCount + quantity;
+            alert(`${quantity} টি পণ্য কার্টে যোগ করা হয়েছে!`);
+        }
+
+        function orderNow() {
+            alert('অর্ডার প্রক্রিয়া শুরু হচ্ছে...');
+        }
+
+        function scrollToOrder() {
+            document.getElementById('orderSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function submitOrder() {
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const address = document.getElementById('address').value;
+
+            if (!name || !phone || !address) {
+                alert('অনুগ্রহ করে সকল প্রয়োজনীয় তথ্য পূরণ করুন।');
+                return;
+            }
+
+            alert('আপনার অর্ডার সফলভাবে সম্পন্ন হয়েছে! আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।');
+        }
+
+        function callNow() {
+            window.location.href = 'tel:01974757999';
+        }
+
+        function showTab(tabName) {
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            event.target.classList.add('active');
+
+            if (tabName === 'reviews') {
+                document.getElementById('tabContent').innerHTML = `
+                    <h3 style="color: #1A237E; font-size: 28px; margin-bottom: 25px;">Customer Reviews</h3>
+                    <p style="text-align: center; padding: 60px 20px; color: #757575;">No reviews yet. Be the first to review this product!</p>
+                `;
+            } else {
+                location.reload();
+            }
+        }
+
+        const thumbnails = document.querySelectorAll('.thumbnail');
+        thumbnails.forEach((thumb, index) => {
+            thumb.addEventListener('click', function() {
+                thumbnails.forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
 </body>
 </html>
